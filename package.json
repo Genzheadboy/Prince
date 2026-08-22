@@ -1,0 +1,13 @@
+{
+  "name": "netaccess-redesign",
+  "version": "1.0.0",
+  "description": "NetAccess Systems redesigned website using Tailwind CLI",
+  "main": "index.html",
+  "scripts": {
+    "build": "tailwindcss -i ./css/input.css -o ./dist/output.css --minify",
+    "watch": "tailwindcss -i ./css/input.css -o ./dist/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
